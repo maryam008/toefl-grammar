@@ -1,0 +1,23 @@
+TOEFL Kit Grammar Lab v3 — verification
+Source commit: 16b4bd0bdbdb3334bc77a9211f3212fd5c433545
+Source: original hosted-site Git repository.
+Result:
+- All 8 runtime files copied byte-for-byte from the original dist folder.
+- Node.js syntax checks: all 6 JavaScript files passed.
+- Content: 41 unique lessons, 6 groups, 246 lesson questions,
+  40 book-derived original practice variations, 40 book analyses/answer keys,
+  41 detailed lessons, 41 coaching modules and 41 sentence-building challenges.
+- All 286 question objects have 4 options, a valid answer index, and explanation.
+  All 40 book records have a valid key, lesson reference, and explanation.
+- Browser, local static HTTP: dashboard, lesson and detailed examples rendered;
+  a sample exercise selected and committed, correct-answer feedback displayed;
+  progress and mistake count persisted after reload; book workshop rendered 40
+  navigation buttons and a saved answer explanation; puzzle displayed correct
+  word order; mock quiz opened with 40-question navigator and 25-minute timer.
+- All scripts and stylesheet use relative paths. No remote runtime dependencies
+  or fetch calls found. ZIP entries verified after extraction.
+Limitations:
+- Browser testing sampled features; did not manually answer all 286 questions.
+- Direct file:// opening, complete timed exam, PDF viewing, and actual deployment
+  to a GitHub account were not tested in this environment.
+- User's prior browser-local progress and personal PDF are not included.

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grammar Lab | آموزش گرامر TOEFL و MSRT</title>
+<meta name="description" content="دوره تعاملی گرامر تافل و MSRT با درس‌نامه، تمرین، آزمون و مرور اشتباهات">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="brand-symbol">G<span>.</span></div><div><strong>Grammar Lab</strong><small>TOEFL KIT · MSRT</small></div></div>
+  <div class="side-label">فضای مطالعه</div>
+  <nav class="navigation" aria-label="منوی اصلی">
+    <button class="nav current" data-view="home"><span class="nav-symbol">▦</span><span>داشبورد</span></button>
+    <button class="nav" data-view="plan"><span class="nav-symbol">▣</span><span>مطالعه روزانه</span></button>
+    <button class="nav" data-view="course"><span class="nav-symbol">▤</span><span>دوره گرامر</span></button>
+    <button class="nav" data-view="book"><span class="nav-symbol">▧</span><span>کارگاه کتاب اصلی</span></button>
+    <button class="nav" data-view="game"><span class="nav-symbol">◇</span><span>باشگاه گرامر</span></button>
+    <button class="nav" data-view="analysis"><span class="nav-symbol">▥</span><span>تعیین سطح و تحلیل</span></button>
+    <button class="nav" data-view="mock"><span class="nav-symbol">◷</span><span>آزمون جامع</span></button>
+    <button class="nav" data-view="review"><span class="nav-symbol">↻</span><span>مرور اشتباهات</span><span id="wrongBadge" class="count"></span></button>
+  </nav>
+  <div class="side-divider"></div>
+  <div class="side-label">مباحث آموزشی</div>
+  <label class="search-wrap"><span>⌕</span><input id="lessonSearch" aria-label="جستجوی درس" placeholder="جستجوی مبحث..." autocomplete="off"></label>
+  <div id="courseNav" class="course-nav"></div>
+  <div class="sidebar-bottom"><span class="local-icon">●</span> پیشرفت در همین مرورگر ذخیره می‌شود.</div>
+</aside>
+<div id="overlay" class="overlay"></div>
+<main class="main">
+  <header class="topbar"><div class="top-left"><button class="icon-button mobile-menu" id="menuToggle" aria-label="باز کردن منو">☰</button><div class="breadcrumb"><span>Grammar Lab</span><span class="breadcrumb-divider">/</span><span id="crumb">داشبورد</span></div></div><div class="top-meta"><span class="small-status"><span></span> دوره خودآموز</span><div class="avatar" aria-label="دانشجو">GL</div></div></header>
+  <div class="content" id="app" aria-live="polite"></div>
+  <footer class="footer"><span dir="ltr">Grammar Lab · TOEFL / MSRT</span><span>آموزش تألیفی و مستقل، بر پایه مهارت‌های آزمونی بخش Structure & Written Expression.</span></footer>
+</main>
+</div>
+<script src="course.js"></script><script src="coach.js"></script><script src="deep.js"></script><script src="book.js"></script><script src="activities.js"></script><script src="app.js"></script>
+</body></html>
